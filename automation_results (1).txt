@@ -1,0 +1,65 @@
+IoT Automation System Results
+============================================================
+
+Time: 2026-06-03 08:24:55
+Temp: 39.85C | Humidity: 52.93% | Motion: Detected
+HIGH TEMP ALERT! - Cooling fan turned ON
+Humidity is normal
+MOTION ALERT! - Security light turned ON
+
+Time: 2026-06-03 08:24:56
+Temp: 27.75C | Humidity: 56.32% | Motion: Not Detected
+Temperature is normal
+Humidity is normal
+No motion, lights OFF
+
+Time: 2026-06-03 08:24:57
+Temp: 37.17C | Humidity: 56.92% | Motion: Not Detected
+HIGH TEMP ALERT! - Cooling fan turned ON
+Humidity is normal
+No motion, lights OFF
+
+Time: 2026-06-03 08:24:58
+Temp: 29.4C | Humidity: 77.76% | Motion: Detected
+Temperature is normal
+HIGH HUMIDITY ALERT! - Dehumidifier turned ON
+MOTION ALERT! - Security light turned ON
+
+Time: 2026-06-03 08:24:59
+Temp: 34.41C | Humidity: 79.86% | Motion: Detected
+Temperature is normal
+HIGH HUMIDITY ALERT! - Dehumidifier turned ON
+MOTION ALERT! - Security light turned ON
+
+Time: 2026-06-03 08:25:00
+Temp: 27.27C | Humidity: 70.71% | Motion: Not Detected
+Temperature is normal
+HIGH HUMIDITY ALERT! - Dehumidifier turned ON
+No motion, lights OFF
+
+Time: 2026-06-03 08:25:01
+Temp: 24.61C | Humidity: 63.97% | Motion: Not Detected
+Temperature is normal
+Humidity is normal
+No motion, lights OFF
+
+Time: 2026-06-03 08:25:02
+Temp: 31.25C | Humidity: 51.64% | Motion: Not Detected
+Temperature is normal
+Humidity is normal
+No motion, lights OFF
+
+Time: 2026-06-03 08:25:03
+Temp: 23.77C | Humidity: 59.35% | Motion: Detected
+Temperature is normal
+Humidity is normal
+MOTION ALERT! - Security light turned ON
+
+Time: 2026-06-03 08:25:04
+Temp: 34.82C | Humidity: 35.18% | Motion: Detected
+Temperature is normal
+Humidity is normal
+MOTION ALERT! - Security light turned ON
+
+============================================================
+Automation check complete!
