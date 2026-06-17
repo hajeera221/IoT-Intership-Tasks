@@ -1,0 +1,40 @@
+IoT Internship Tasks 🌐
+
+This repository contains all the tasks completed during my IoT internship.
+
+## Tasks Completed
+
+### Task 1 - Introduction to IoT & Device Communication
+- Studied IoT architecture (Device, Network, Cloud layers)
+- Identified real-world IoT use cases
+- Explained data flow in an IoT system
+
+### Task 2 - Sensor Data Simulation
+- Simulated temperature, humidity and motion sensor data using Python
+- Displayed sensor readings on screen
+- Stored data in a CSV file
+
+### Task 3 - IoT Data Monitoring Dashboard
+- Built a visual dashboard using Python and matplotlib
+- Created charts for temperature, humidity and motion data
+- Saved dashboard as an image file
+
+### Task 4 - IoT Automation Logic
+- Built automation rules based on sensor data
+- Triggered alerts when temperature > 35°C
+- Triggered alerts when humidity > 70%
+- Triggered alerts when motion is detected
+
+## Tools Used
+- Python 3
+- Google Colab
+- Libraries: pandas, matplotlib, csv, datetime
+
+## Files
+- Task1_IoT_Introduction.docx
+- Task2_Sensor_Data_Simulation.docx
+- Task3_IoT_Dashboard.docx
+- Task4_IoT_Automation_Logic.docx
+- sensor_data.csv
+- iot_dashboard.png
+- automation_results.txt
